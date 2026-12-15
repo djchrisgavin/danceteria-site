@@ -1,8 +1,22 @@
 {
   "source": "Shotgun Events API",
   "organizer_id": "175441",
-  "updated_at": "2026-12-14T15:44:40.090698+00:00",
+  "updated_at": "2026-12-15T12:44:46.096558+00:00",
   "events": [
+    {
+      "id": 631473,
+      "name": "DANCETERIA CLASSICS • XAVIER MAS (aka KONKA) + NARS",
+      "start_time": "2026-12-17T22:59:00.000Z",
+      "end_time": "2026-12-18T05:00:00.000Z",
+      "url": "https://shotgun.live/events/danceteria-classics-23-14",
+      "slug": "danceteria-classics-23-14",
+      "cover_url": "https://assets.shotgun.live/image/upload/c_limit,f_webp,fl_lossy,q_auto:good,w_1080/v1/production/artworks/Classics-17-decembre-1920x1080_jjvn8q",
+      "portrait_url": "https://assets.shotgun.live/image/upload/c_limit,f_webp,fl_lossy,q_auto:good,w_1080/v1/production/artworks/classics_vezgcy",
+      "description": "DANCETERIA CLASSICS\nJEUDI 17 DÉCEMBRE • 00H À 06H\n\nPour Noël, on prend un peu d’avance. Jeudi, juste avant les vacances, on vous offre l’entrée toute la nuit 🎁\n\nXavier Mas (aka Konka) et Nars reprennent les platines de Danceteria pour six heures de Classics. Au programme, la house des années 90, les longues montées de la progressive house des années 2000 et la techno de Detroit.\n\nIl y a les disques qu’on reconnaît au premier kick et ceux dont on cherche encore le titre vingt ans après. Jeudi, on ressort les deux.\n\nXAVIER MAS (aka KONKA)\nhttps://www.instagram.com/xaviermaskonka/\n\nNARS\nhttps://www.instagram.com/romain_tauroentum/\n\nEntrée gratuite de minuit à 6h, dans la limite des places disponibles.\n18 rue Saint-Saëns, 13001 Marseille\n\n---------------------------------------\n\n🌟 DANCETERIA: More than a Club 🌟\n\n⏰ Horaires : 00h–06h\n🎧 4 espaces • Dancing / Drinking / Speaking / Chilling\n\n▶️ Club climatisé ❄️\n▶️ Funktion One sound system\n▶️ Mapping/light show\n\n📍 INFOS PRATIQUES :\n🚇 Proximité métro Vieux Port\nParkings à proximité :\n🅿️ Parking Charles de Gaulle\n🅿️ Parking Estienne d'Orves\n\n📞 Contact : www.danceteria.fr\n\nInstagram : https://instagram.com/danceteria_marseille\nFacebook : www.facebook.com/danceteria.marseille",
+      "visibility": "public",
+      "organizer_name": "danceteria",
+      "location_name": null
+    },
     {
       "id": 629430,
       "name": "ACIDO ! L’AMATEUR ALL NIGHT LONG @ DANCETERIA",
